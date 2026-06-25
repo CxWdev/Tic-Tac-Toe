@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Tic - Tac - Toe</title>
+</head>
+<body>
+    <div class="points">
+        <div class="red">
+            <h2>RED</h2>
+            <h4 class="counter" id="red">0</h4>
+        </div>
+
+        <div class="red">
+            <h2>Draws</h2>
+            <h4 class="counter" id="tie">0</h4>
+        </div>
+
+        <div class="blue">
+            <h2>BLUE </h2>
+            <h4 class="counter" id="blue">0</h4>
+        </div>
+
+    </div>
+        <div class="A">
+            <h3 id="results"></h3>
+            <h1>Tic - Tac - Toe</h1>
+            <div class="container">
+                <button class="tile" type="button"></button>
+                <!--top-left-->
+                <button class="tile" type="button"></button>
+                <!--top-center-->
+                <button class="tile" type="button"></button>
+                <!--top-right-->
+
+                <button class="tile" type="button"></button>
+                <!--middle-left-->
+                <button class="tile" type="button"></button>
+                <!--middle-center-->
+                <button class="tile" type="button"></button>
+                <!--middle-right-->
+
+                <button class="tile" type="button"></button>
+                <!--bottom-left-->
+                <button class="tile" type="button"></button>
+                <!--bottom-center-->
+                <button class="tile" type="button"></button>
+                <!--bottom-right-->
+            </div>
+            <button type="button" id="reset" onclick="reset()">Reset</button>
+        </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

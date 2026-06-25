@@ -1,0 +1,72 @@
+body {
+    background-color: rgb(208, 225, 225);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+div.container {
+    display: grid;
+    grid-template-rows: repeat(3, 100px);
+    grid-template-columns: repeat(3, 100px);
+
+    gap: 7px;
+}
+
+div.A {
+    background-color: rgb(255, 255, 255);
+    border: 1px solid;
+    border-radius: 30px;
+
+    padding: 10px;
+    width: fit-content;
+    margin: 0 auto;
+    text-align: center;
+}
+
+div.container>button {
+    background-color: rgb(66, 66, 66);
+    border-radius: 7px;
+    transition: transform 0.2s ease-out;
+}
+div.container>button:hover{
+    transform: scale(1.07);
+}
+div.container>button:active {
+    transform: scale(1.02);
+}
+button#reset {
+    border: 3px solid;
+    border-radius: 40px;
+
+    height: 80px;
+    width: 80px;
+
+    padding: 20px;
+    margin: 12px;
+
+    transition: transform 0.2s ease;
+}
+button#reset:hover{
+    background-color: rgb(119, 119, 119);
+    cursor: pointer;
+}
+button#reset:active{
+    transform: scale(0.9);
+}
+h3#results {
+    display: none;
+    border: 2px solid;
+    border-radius: 15px;
+    padding: 4px;
+}
+div.points{
+    display:flex;
+    border: 3px solid;
+    background-image: linear-gradient(to right, red, blue);
+    border-radius: 40px;
+    justify-content: space-around;
+    text-align: center;
+}
+h4.counter {
+    margin: 0;
+    font-size: 30px;
+}
